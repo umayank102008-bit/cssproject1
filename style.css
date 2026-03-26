@@ -1,0 +1,124 @@
+body {
+    background-color: darkgray;
+}
+
+div.header {
+    height: 100px;
+    background-color: #ffffff;
+    text-align: center;
+    padding: 20px;
+    margin: 15px;
+    border-bottom: 2px solid #b0b0f8;
+}
+
+div.pages {
+    height: auto;
+    background-color: #dbf2f7;
+    text-align: center;
+    margin: 15px;
+    padding: 10px;
+    border: 1px solid #aaffaa;
+}
+
+a {
+    height: auto;
+    background-color: #ffffff;
+    border: 0.5px solid rgb(59, 85, 235);
+    text-decoration: none;
+    color: black;
+    font-size: 16px;
+    margin: 0 15px;
+    padding: 8px;
+}
+
+div.intro {
+    height: auto;
+    background-color: #ffffff;
+    padding: 20px;
+    margin: 15px;
+    border: 1px solid #aaaaff;
+}
+
+img {
+    padding: 10px;
+    border: 1px solid #aaffaa;
+}
+
+div.imp {
+    height: auto;
+    background-color: #ffffff;
+    padding: 20px;
+    margin: 15px;
+    border: 1px solid #aaaaff;
+}
+
+div.footer {
+    height: 50px;
+    background-color: #ffffff;
+    text-align: center;
+    padding: 20px;
+    margin: 15px;
+    border: 1px solid #aaaaff;
+}
+
+div.i {
+    height: auto;
+    background-color: #ffffff;
+    padding: 20px;
+    margin: 15px;
+    border: 1px solid #aaaaff;
+}
+
+div.ii {
+    height: auto;
+    background-color: #ffffff;
+    padding: 20px;
+    margin: 15px;
+    border: 1px solid #aaaaff;
+}
+
+div.iii {
+    height: auto;
+    background-color: #ffffff;
+    padding: 20px;
+    margin: 15px;
+    border: 1px solid #aaaaff;
+}
+
+a.i {
+    height: auto;
+    background-color: #ffffff;
+    border: 0.5px solid rgb(59, 85, 235);
+    text-decoration: none;
+    color: black;
+    font-size: 16px;
+    margin: 0 15px;
+    padding: 8px;
+}
+
+div.a {
+    height: auto;
+    background-color: #ffffff;
+    padding: 20px;
+    margin: 15px;
+    border: 1px solid #aaaaff;
+}
+
+div.b {
+    height: auto;
+    background-color: #ffffff;
+    padding: 20px;
+    margin: 15px;
+    border: 1px solid #aaaaff;
+}
+
+a.ii {
+    height: auto;
+    background-color: #ffffff;
+    border: 0.5px solid rgb(59, 85, 235);
+    text-decoration: none;
+    color: black;
+    font-size: 16px;
+    margin: 0 15px;
+    padding: 8px;
+}
